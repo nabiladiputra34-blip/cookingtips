@@ -98,7 +98,7 @@
                 <hr>
 
                 <h5 class="mb-3">Our Contact</h5>
-                <p>WhatsApp: +62 822 3656 8321</p>
+                <p>WhatsApp: +62 81337634341</p>
                 <p>Email: info@sanurcookingclass.com</p>
 
             </div>

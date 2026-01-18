@@ -58,8 +58,10 @@
     </div>
 </div>
 
+<!-- PROGRAM VISUAL SECTION -->
+<div class="container my-5">
+    <div class="row g-4">
 
-        <!-- PROGRAM 1 -->
         <div class="col-md-4">
             <div class="card text-white"
                 style="height:300px; background:url('https://images.unsplash.com/photo-1556910103-1c02745aae4d') center/cover">
@@ -70,7 +72,6 @@
             </div>
         </div>
 
-        <!-- PROGRAM 2 -->
         <div class="col-md-4">
             <div class="card text-white"
                 style="height:300px; background:url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover">
@@ -81,7 +82,6 @@
             </div>
         </div>
 
-        <!-- PROGRAM 3 -->
         <div class="col-md-4">
             <div class="card text-white"
                 style="height:300px; background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover">
@@ -94,38 +94,20 @@
 
     </div>
 </div>
+
 <!-- HOW TO BOOK -->
 <div class="container my-5">
     <h2 class="text-center mb-4">How to Book</h2>
 
     <div class="row text-center">
-
-        <div class="col-md-3">
-            <h1 class="text-danger">1</h1>
-            <p>Pilih program memasak</p>
-        </div>
-
-        <div class="col-md-3">
-            <h1 class="text-danger">2</h1>
-            <p>Klik tombol Book Now</p>
-        </div>
-
-        <div class="col-md-3">
-            <h1 class="text-danger">3</h1>
-            <p>Isi data pendaftaran</p>
-        </div>
-
-        <div class="col-md-3">
-            <h1 class="text-danger">4</h1>
-            <p>Datang & mulai memasak</p>
-        </div>
-
+        <div class="col-md-3"><h1 class="text-danger">1</h1><p>Pilih program memasak</p></div>
+        <div class="col-md-3"><h1 class="text-danger">2</h1><p>Klik tombol Book Now</p></div>
+        <div class="col-md-3"><h1 class="text-danger">3</h1><p>Isi data pendaftaran</p></div>
+        <div class="col-md-3"><h1 class="text-danger">4</h1><p>Datang & mulai memasak</p></div>
     </div>
 
     <div class="text-center mt-4">
-        <a href="/book" class="btn btn-danger btn-lg px-5">
-            Book Your Class Now
-        </a>
+        <a href="/book" class="btn btn-danger btn-lg px-5">Book Your Class Now</a>
     </div>
 </div>
 
