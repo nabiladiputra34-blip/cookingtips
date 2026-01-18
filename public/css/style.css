@@ -1,0 +1,65 @@
+.program-card {
+    transition: all 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.hero-section {
+    animation: heroSlide 20s infinite;
+}
+
+@keyframes heroSlide {
+    0% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url('/images/hero/hero.jpg');
+    }
+    25% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url('/images/hero/hero1.jpg');
+    }
+    50% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url('/images/hero/hero2.jpg');
+    }
+    75% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url('/images/hero/hero3.jpg');
+    }
+}
+/* HERO SLIDESHOW TANPA UBAH BLADE */
+.hero-section {
+    animation: heroSlide 15s infinite;
+}
+
+@keyframes heroSlide {
+    0% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    }
+
+    33% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1556910103-1c02745aae4d");
+    }
+
+    66% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+    }
+
+    100% {
+        background-image:
+        linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    }
+}
+
